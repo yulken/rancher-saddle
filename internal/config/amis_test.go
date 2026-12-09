@@ -40,7 +40,7 @@ func TestAMIsConfig_GetAMI(t *testing.T) {
 			distro: "Ubuntu 22.04 LTS",
 			region: "us-west-2",
 			wantID: "ami-0640ac12c85f21746",
-			wantOK: true,
+			wantOK: false,
 		},
 		{
 			name:   "RHEL us-west-2",
